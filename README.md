@@ -1,7 +1,7 @@
 # AI_To-DO_Calendar
 AI enhanced to do Calendar is a personal productivity web application that brings events, goals, and ideas into one place instead of being scattered.
 
-##What Users Can DO
+## What Users Can DO
 - Can Create Goals
 - Schedule Events and Meetings
 - Capture Ideas as Short Notes
@@ -10,7 +10,7 @@ AI enhanced to do Calendar is a personal productivity web application that bring
 - Set Alerts if an event or goal is missed
 - Ask AI to breakdown long term goals into milestones, suggesting free time slots.
 
-##User Flow
+## User Flow
 1. Login/Sign Up
 2. Dashboard showing today's events or goals
 3. Calendar for viewing and managing slots
